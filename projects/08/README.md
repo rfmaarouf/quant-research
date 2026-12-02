@@ -1,26 +1,5 @@
-# Project 08 — Quantitative Research
-
-**Status:** Setup complete; research topic and implementation pending.
-
-## Objective
-
-To be defined when the Project 08 research topic is selected.
-
-## Workflow
-
-1. Write concise theory and methodology notes.
-2. Implement a reproducible Python baseline.
-3. Add tests and run the experiment.
-4. Save figures and document findings.
-5. Finalize the README and commit the completed project.
-
-## Structure
-
-- `src/` — Project-specific Python implementation
-- `tests/` — Validation and automated tests
-- `figures/` — Plots and visual results
-- `notes/` — Research notes
-
-## Status
-
-Repository scaffold only. No strategy performance, experiment, or completed implementation is claimed.
+# Project 08 — Statistical Arbitrage: Pairs Trading
+Hypothesis: a cointegrated pair may exhibit mean-reverting log-price spreads. XOM/CVX is a candidate, not an established cointegrated pair.
+Fit log CVX on log XOM using the first 60% of observations; report Engle–Granger training p-value. Use trailing 60-day mean and standard deviation excluding the current observation. Enter at |z| > 2, exit at |z| <= 0.5. Gross exposure normalized to one; two-close lag avoids same-close execution; 5 bps per unit turnover. Report test return, Sharpe and drawdown. No borrow fees, financing or market impact modeled. Do not interpret results as evidence of profitability without further validation.
+Run from repository root: `pip install numpy pandas yfinance statsmodels matplotlib`, then `python projects/08/src/pairs.py`.
+Status: baseline code supplied; empirical run pending.
