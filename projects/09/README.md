@@ -1,0 +1,4 @@
+# Project 09 — GARCH Volatility Modeling
+Hypothesis: conditional variance forecasts may outperform a 20-day historical variance benchmark. Model: h(t)=omega+alpha*r(t-1)^2+beta*h(t-1). Use SPY daily log returns in percent units, zero conditional mean and normal innovations. Start with 500 observations, refit every 20 days on expanding history and update variance daily. Compare strictly one-step-ahead predictions using squared returns as noisy realized variance proxy, QLIKE and MSE; lower is better. Annualize volatility by multiplying daily standard deviation by sqrt(252). Limitations: noisy target, normal tails, single asset and no trading claim.
+Run: `pip install numpy pandas yfinance arch matplotlib`, then `python projects/09/src/garch.py`.
+Status: baseline code supplied; empirical run pending.
